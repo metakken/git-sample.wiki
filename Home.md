@@ -1,0 +1,1 @@
+test-folder/li_maneger/li_maneger.php :保有資格登録機能のメインプログラムです
